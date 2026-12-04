@@ -1,0 +1,3 @@
+# agent 向けの skill は agent への指示であり、docs として読まれる文書ではないため検査しない
+.claude/skills/**
+.agents/skills/**
