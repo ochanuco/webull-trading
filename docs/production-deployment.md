@@ -150,7 +150,7 @@ op run -- pnpm run issue-token
 |---|---|
 | `dryRun` | **`true`** (default、まだ仮想取引) |
 | `tradingEnabled` | `false` (D1) / env=`false` で強制 OFF |
-| `marketHoursCheck` | `true` (本番市場時間外で発注しない) |
+| `marketHoursCheck` | `true` (本番では市場時間外に発注しない) |
 | `maxOrderNotionalUsd` / `maxOrderNotionalJpy` | 妥当な値 |
 
 ### C2. 銘柄 universe を設定

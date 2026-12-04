@@ -1,6 +1,6 @@
 # Env 分離運用 (#277)
 
-dev / staging / production を worker / D1 / DO namespace / secrets で物理的に分離する。本番口座接続前の prod 誤爆 (`webull-trading` 単一 worker に dev も staging も live key も同居) を防ぐ。
+dev / staging / production を worker / D1 / DO namespace / secrets で物理的に分離する。本番口座に接続する前の prod 誤爆 (`webull-trading` 単一 worker に dev も staging も live key も同居) を防ぐ。
 
 ## 4 つの実行プロファイル
 

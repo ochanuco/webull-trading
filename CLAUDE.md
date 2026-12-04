@@ -4,7 +4,7 @@
 
 ## この repo の前提
 
-- **POC**: 小規模 retail の算出的自動売買 (Webull OpenAPI, Cloudflare Workers, Hono, TypeScript)
+- **POC**: 小規模 retail の算出的な自動売買 (Webull OpenAPI, Cloudflare Workers, Hono, TypeScript)
 - **POC status: 全 Phase 1–5 merged、[#1](https://github.com/ochanuco/webull-trading/issues/1) closed。以降の作業は [follow-up issues](#関連リンク) 参照**
 - **実マネー前提で fail-closed 設計**。`DRY_RUN=true` / `TRADING_ENABLED=false` が既定
 - **Phase 単位 PR** (POC 時): 各 Phase の scope を守る (#3 Phase 2 / #4 Phase 3 / #5 Phase 4 / #6 Phase 5 — 全 closed)

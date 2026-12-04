@@ -56,7 +56,7 @@
 | `backtest_run` | 検証結果。期間・銘柄・初期資金 (USD / JPY 別)・集計指標・銘柄別指標。資産推移は保存せず、リプレイで再計算する (同じ日足なら結果は決定的) |
 | `model_deployment` | 昇格履歴。`env` (worker の `ENVIRONMENT`) ごとに `ended_at IS NULL` の行が稼働中モデル。部分 unique index で、同じ環境に稼働中が 2 行できないことを DB 側でも保証 |
 
-- `env` はリクエストからは受け取らず、worker 自身の `ENVIRONMENT` を使う。staging の worker が production の昇格を記録することはできない
+- `env` はリクエストからは受け取らず、worker 自身の `ENVIRONMENT` を使う。staging の worker が production の昇格を記録できない
 - `GET /admin/models` の `driftKeys` は、昇格後に `global_config` が手で書き換えられたキー。空でなければ、稼働中モデルのリプレイは本番の挙動と一致しない
 
 ## リプレイの前提 (結果を読むときの注意)
